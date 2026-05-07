@@ -264,7 +264,7 @@ padding: 0,
       fontFamily: F.mono, fontSize: 9.5, letterSpacing: "0.14em",
       textTransform: "uppercase", color: "#504b44", marginTop: 28, marginBottom: 0,
     }}>
-      By Aiden Maila · Evolentra · Cape Town
+      By Aiden Maila · Evolentra LLC
     </p>
   </div>
 
@@ -591,7 +591,7 @@ padding: 0,
       fontSize: 12.5, color: "#5a5550", lineHeight: 1.65,
     }}>
       <strong style={{ color: "#908b84", display: "block" }}>Aiden Maila</strong>
-      Founder, Evolentra · Cape Town<br />
+      Founder, Evolentra LLC<br />
       AI workflow training for business teams
     </div>
   </div>
