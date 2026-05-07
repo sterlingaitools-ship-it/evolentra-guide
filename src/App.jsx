@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import React, { useState, useEffect } from "react";
 
 const C = {
 black: "#0f0f0f",
@@ -72,6 +72,33 @@ boxSizing: "border-box",
 );
 }
 
+
+function CopyButton({ textId, getText }) {
+  const [copied, setCopied] = React.useState(false);
+  const handleCopy = () => {
+    const text = getText();
+    navigator.clipboard.writeText(text).then(() => {
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    });
+  };
+  return (
+    <button onClick={handleCopy} style={{
+      fontFamily: F.mono,
+      fontSize: 10,
+      letterSpacing: '0.15em',
+      textTransform: 'uppercase',
+      padding: '7px 16px',
+      background: copied ? '#c8f060' : '#0f0f0f',
+      color: copied ? '#0f0f0f' : '#c8f060',
+      border: '1px solid #c8f060',
+      borderRadius: 2,
+      cursor: 'pointer',
+      marginBottom: 20,
+      transition: 'all 0.2s',
+    }}>{copied ? 'Copied' : 'Copy Prompt'}</button>
+  );
+}
 function Note({ children }) {
 return (
 <p style={{
@@ -451,7 +478,8 @@ padding: 0,
 </PromptBox>
 
 
-    <SectionLabel>Filled Example -- new business meeting with a property developer</SectionLabel>
+    <CopyButton getText={() => 'Meeting with [CLIENT NAME / COMPANY] on [DATE]. I am [YOUR NAME, ROLE] at [YOUR BUSINESS].\n\nMy goal: [what does a good outcome look like for me]\nTheir likely goal: [what do they want from this meeting]\nThe tension: [what might make this difficult or go sideways]\n\nBackground:\n[PASTE EMAILS / NOTES / DEAL HISTORY]\n\nGive me:\n1. The single outcome I must leave with\n2. 5 questions that move toward that outcome\n3. One thing to watch for -- the moment it might go off track and what to do'} />
+<SectionLabel>Filled Example -- new business meeting with a property developer</SectionLabel>
     <PromptBox>
 
 
@@ -503,7 +531,8 @@ padding: 0,
 </PromptBox>
 
 
-    <SectionLabel>Filled Example -- Marchetti Legal quoting a property developer retainer</SectionLabel>
+    <CopyButton getText={() => 'You are helping [YOUR BUSINESS] draft a pricing proposal.\nWhat we do: [one sentence -- what you do and who for]\nTypical client: [size, budget sensitivity, what they care about]\nPricing philosophy: [e.g. we charge for outcomes / we do not discount / we anchor high]\n\nScope:\n[WHAT THEY HAVE ASKED FOR]\n\nContext:\n[budget mentioned / competitor pricing / sensitivity]\n\nDraft 3 tiers: Entry, Core, Full.\nFor each: what is in, what is out, the price, and one sentence on why a client would choose it -- written from their perspective, not mine.'} />
+<SectionLabel>Filled Example -- Marchetti Legal quoting a property developer retainer</SectionLabel>
     <PromptBox>
 
 
