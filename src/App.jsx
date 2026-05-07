@@ -341,6 +341,7 @@ padding: 0,
 
 {"You are writing a weekly status report for "}<Ph>BUSINESS NAME</Ph>{", a "}<Ph>BUSINESS TYPE</Ph>{" based in "}<Ph>CITY</Ph>{". The audience is "}<Ph>who reads this</Ph>{". Tone: "}<Ph>formal / direct / conversational</Ph>{". No filler language or corporate speak.\n\nNotes from this week:\n"}<Ph>PASTE YOUR NOTES</Ph>{"\n\nWrite a weekly update. Three headings: Wins, Blockers, Next Week. Bullet points. Max 280 words. Cut anything that doesn't help the reader decide or act."}
 </PromptBox>
+<CopyButton getText={() => 'You are writing a weekly status report for [BUSINESS NAME], a [BUSINESS TYPE] based in [CITY]. The audience is [who reads this]. Tone: [formal / direct / conversational]. No filler language or corporate speak.\n\nNotes from this week:\n[PASTE YOUR NOTES]\n\nWrite a weekly update. Three headings: Wins, Blockers, Next Week. Bullet points. Max 280 words. Cut anything that does not help the reader decide or act.'} />
 <Note>^ Copy. Fill yellow sections. Paste notes. Send.</Note>
 
 
@@ -424,6 +425,7 @@ padding: 0,
 
 {"You are writing an internal SOP for "}<Ph>BUSINESS NAME</Ph>{". Team size: "}<Ph>e.g. 6 people</Ph>{". Person following this: "}<Ph>role and brief context</Ph>{". Write for someone who is "}<Ph>smart but new / experienced but unfamiliar with our systems</Ph>{".\n\nProcess: "}<Ph>WHAT THIS SOP COVERS</Ph>{"\n\nHow we currently do it:\n"}<Ph>PASTE VOICE NOTE TRANSCRIPT OR ROUGH NOTES</Ph>{"\n\nNumbered steps. Plain English. No passive voice. Mark any gaps as [NEEDS DETAIL]."}
 </PromptBox>
+<CopyButton getText={() => 'You are writing an internal SOP for [BUSINESS NAME]. Team size: [e.g. 6 people]. Person following this: [role and brief context]. Write for someone who is [smart but new / experienced but unfamiliar with our systems].\n\nProcess: [WHAT THIS SOP COVERS]\n\nHow we currently do it:\n[PASTE VOICE NOTE TRANSCRIPT OR ROUGH NOTES]\n\nNumbered steps. Plain English. No passive voice. Mark any gaps as [NEEDS DETAIL].'} />
 <Note>^ Voice note → transcript → paste. Most SOPs take 4 minutes this way.</Note>
 
 
