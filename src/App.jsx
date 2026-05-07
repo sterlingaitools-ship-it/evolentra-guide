@@ -193,7 +193,7 @@ return (
 fontFamily: F.serif, fontSize: 30, color: C.accent,
 position: "absolute", left: 0, top: -4, lineHeight: 1,
 }}>"</span>
-<p style={{ fontSize: 13, lineHeight: 1.75, color: "#5a5550", fontStyle: "italic", margin: 0 }}>{children}</p>
+<p style={{ fontSize: 13, lineHeight: 1.75, color: "#b0a89e", fontStyle: "italic", margin: 0 }}>{children}</p>
 </div>
 );
 }
@@ -262,7 +262,7 @@ padding: 0,
     </p>
     <p style={{
       fontFamily: F.mono, fontSize: 9.5, letterSpacing: "0.14em",
-      textTransform: "uppercase", color: "#504b44", marginTop: 28, marginBottom: 0,
+      textTransform: "uppercase", color: "#b0a89e", marginTop: 28, marginBottom: 0,
     }}>
       By Aiden Maila · Evolentra LLC
     </p>
@@ -588,7 +588,7 @@ padding: 0,
     <div style={{
       marginTop: 28, paddingTop: 20,
       borderTop: "1px solid #222",
-      fontSize: 12.5, color: "#5a5550", lineHeight: 1.65,
+      fontSize: 12.5, color: "#b0a89e", lineHeight: 1.65,
     }}>
       <strong style={{ color: "#908b84", display: "block" }}>Aiden Maila</strong>
       Founder, Evolentra LLC<br />
