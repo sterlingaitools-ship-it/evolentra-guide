@@ -392,6 +392,8 @@ padding: 0,
 {"You are drafting a reply email for "}<Ph>YOUR NAME / BUSINESS</Ph>{". Communication style: "}<Ph>direct / warm but professional / no-nonsense</Ph>{". No over-apologising. No filler phrases like 'I hope this finds you well.'\n\nClient relationship: "}<Ph>new / long-standing / difficult / high-value</Ph>{"\nCore issue: "}<Ph>one sentence -- what's actually going on</Ph>{"\nWhat I want to achieve: "}<Ph>resolve it / buy time / set a boundary / de-escalate</Ph>{"\n\nEmail received:\n"}<Ph>PASTE EMAIL</Ph>{"\n\nWrite 3 draft replies:\n1. Firm and clear -- facts and next step, no apology\n2. Warm and collaborative -- acknowledges frustration, finds middle ground\n3. Brief and final -- one paragraph, closes the loop"}
 </PromptBox>
 <Note>^ The "what I want to achieve" line is the most important. Most people skip it. Don't.</Note>
+<CopyButton getText={() => 'You are drafting a reply email for [YOUR NAME / BUSINESS]. Communication style: [direct / warm but professional / no-nonsense]. No over-apologising. No filler phrases like I hope this finds you well.\n\nClient relationship: [new / long-standing / difficult / high-value]\nCore issue: [one sentence - what is actually going on]\nWhat I want to achieve: [resolve it / buy time / set a boundary / de-escalate]\n\nEmail received:\n[PASTE EMAIL]\n\nWrite 3 draft replies:\n1. Firm and clear\n2. Warm and collaborative\n3. Brief and final'} />
+
 
 
     <SectionLabel>Filled Example -- Marchetti Legal, client disputing an invoice</SectionLabel>
